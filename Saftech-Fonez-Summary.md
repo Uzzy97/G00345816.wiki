@@ -1,2 +1,4 @@
 # What Does Our Application Provide Users:
-**This mobile application provides our valuable customers with mobile phones and accessories as well as customer service, which will be explained in detail further in this documentation.**
+**This mobile application provides our valuable customers with mobile phones and accessories as well as customer service, which will be explained in detail further in this documentation.
+
+This mobile application is made for wholesale purposes. It is aimed for business mostly. But there is a service for customers if they wish to get their device repaired.**
