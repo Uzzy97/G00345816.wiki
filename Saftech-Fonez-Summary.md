@@ -3,5 +3,6 @@
 
 **This mobile application is made for wholesale purposes. It is aimed for business mostly. But there is a service for customers if they wish to get their device repaired.**
 
-# Pages:
+## Pages:
 * **Contains 3 Tab Pages**
+* **Contains 5 Navigation Pages In Menu Toggle (Side Menu)**
