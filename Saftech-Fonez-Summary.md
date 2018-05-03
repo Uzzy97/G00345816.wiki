@@ -1,0 +1,2 @@
+# What Does Our Application Provide Users:
+**This mobile application provides our valuable customers with mobile phones and accessories as well as customer service, which will be explained in detail further in this documentation.**
