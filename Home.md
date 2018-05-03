@@ -1,5 +1,6 @@
-### Responsive slideshow with 3 images
+# Responsive slideshow with 3 images
 Click on any slideshow image and it directs user to the phone page.
+![](https://github.com/Uzzy97/MobileApplicationsProjectG00345816/blob/master/src/assets/imgs/7117caf0-8964-4ee7-b38c-d488ec56207b.jpg)
 
 ### Best selling Samsung phones
 Three phones listed below with description and price.
