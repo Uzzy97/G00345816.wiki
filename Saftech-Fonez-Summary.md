@@ -14,4 +14,4 @@
 ## Contact
 **Contact page contains of two external links, one for Facebook page and one "Call Us" which once clicked that goes to user dial pad. Contact page also contains company logo and company address.**
 ## Phones
-**Phones page contains 12 phones in a grid. Three phones in each row. Each phone has a description and price given to them. **
+**Phones page contains 12 phones in a grid. Three phones in each row. Each phone has a description and price given to them.**
