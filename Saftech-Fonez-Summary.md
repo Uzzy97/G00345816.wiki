@@ -21,4 +21,6 @@
 **Our location page has a google maps API installed in it. Our location page has a map and a marker on Castlerea County Roscommon pin pointing out where Saftech Fonez is based.**
 ## Service
 **Our service page is a functional page. It contains of two buttons, each button contains of a function. "Capture Image" is a button that allows user to pick a photo from camera roll and attach it to the page. "Send Email" is a button that attaches the picked image from camera roll to email application to send it to our company at saftechfonez@gmail.com.**
+## Customer Feedback
+**Customer feedback page is a functional storage page. It stores user input as a feedback to Saftech Fonez. Also customer can clear stored data by pressing the "Clear" button.**
 
