@@ -17,3 +17,5 @@
 **Phones page contains 12 phones in a grid. Three phones in each row. Each phone has a description and price given to them.**
 ## Accessories
 **Accessories page contains of 12 different accessories in a grid. Three accessories in each row. Each accessory has a description and price given to them.**
+## Location
+**Our location page has a google maps API installed in it. Our location page has a map and a marker on Castlerea County Roscommon pin pointing out where Saftech Fonez is based.**
