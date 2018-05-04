@@ -10,6 +10,6 @@
 ## Home
 **Homepage contains of a slideshow and best selling phones including 3 Samsung's and 3 iPhone's. Homepage includes a header title and menu toggle icon - once pressed it opens side menu.**
 ## About
-About page contains company information and what Saftech Fonez provides their customers. 
+**About page contains company information and what Saftech Fonez provides their customers.** 
 ## Contact
-Contact page contains of two external links, one for Facebook page and one "Call Us" which once clicked that goes to user dial pad. Contact page also contains company logo and company address.
+**Contact page contains of two external links, one for Facebook page and one "Call Us" which once clicked that goes to user dial pad. Contact page also contains company logo and company address.**
