@@ -6,3 +6,6 @@
 ## Pages:
 * **Contains 3 Tab Pages**
 * **Contains 5 Navigation Pages In Menu Toggle (Side Menu)**
+
+## Home
+**Homepage contains of a slideshow and best selling phones including 3 Samsung's and 3 iPhone's. Homepage includes a header title and menu toggle icon - once pressed it opens side menu**
