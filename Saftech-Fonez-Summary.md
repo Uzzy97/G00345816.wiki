@@ -25,4 +25,5 @@
 **Customer feedback page is a functional storage page. It stores user input as a feedback to Saftech Fonez. Also customer can clear stored data by pressing the "Clear" button.**
 # Overview
 **Overall, it is a functional and user friendly application. It provides with storage facility and clearing storage facility. This application is for displaying phones and accessories as well as providing customer services as one of the major feature of this application.**
+# This Application Is Best Used For Android Platform To Experience All Functions !
 
